@@ -94,7 +94,7 @@ Mobilis の開発以外には使わず、第三者には渡しません。送っ
 
 ## 連絡先
 - メール：info@nautilus-tech.space
-- 開発コミュニティの Discord：（準備中）
+- 開発コミュニティの Discord：https://discord.gg/NbtcygD3X
 
 ---
 Mobilis is a VRChat troubleshooting tool with photo & world logs (Japanese only, in development).
